@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "nombre": "Acido Argentino",
+    "precio": 180,
+    "stock": 3,
+    "imagen": "/imagenes/acidohermetica.jpg"
+  },
+  {
+    "id": 2,
+    "nombre": "Almafuerte",
+    "precio": 95,
+    "stock": 5,
+    "imagen": "/imagenes/almafuertealmafuerte.webp"
+  },
+  {
+    "id": 3,
+    "nombre": "La Industria del Poder",
+    "precio": 75,
+    "stock": 2,
+    "imagen": "/imagenes/logoslaindustria.webp"
+  },
+  {
+    "id": 4,
+    "nombre": "Luchando Por El Metal",
+    "precio": 210,
+    "stock": 1,
+    "imagen": "/imagenes/luchandov8.jpg"
+  },
+  {
+    "id": 5,
+    "nombre": "Megadeth",
+    "precio": 140,
+    "stock": 8,
+    "imagen": "/imagenes/megadeth.webp"
+  },
+  {
+    "id": 6,
+    "nombre": "Malon",
+    "precio": 85,
+    "stock": 4,
+    "imagen": "/imagenes/malon.jpg"
+  }
+]

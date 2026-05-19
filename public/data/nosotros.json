@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "nombre": "Aaroncito",
+    "puesto": "Desarrollador Frontend",
+    "email": "aaroncito@ejemplo.com",
+    "telefono": "11-5555-1234",
+    "imagen": "/imagenes/Aaroncito.webp"
+  },
+  {
+    "id": 2,
+    "nombre": "Carl",
+    "puesto": "Diseñador UX/UI",
+    "email": "carl@ejemplo.com",
+    "telefono": "11-5555-5678",
+    "imagen": "/imagenes/carl.webp"
+  },
+  {
+    "id": 3,
+    "nombre": "Flork",
+    "puesto": "Project Manager",
+    "email": "flork@ejemplo.com",
+    "telefono": "11-5555-9012",
+    "imagen": "/imagenes/Flork.webp"
+  },
+  {
+    "id": 4,
+    "nombre": "Wiki",
+    "puesto": "Desarrollador Backend",
+    "email": "wiki@ejemplo.com",
+    "telefono": "11-5555-3456",
+    "imagen": "/imagenes/wiki.webp"
+  },
+  {
+    "id": 5,
+    "nombre": "Rick",
+    "puesto": "DevOps Engineer",
+    "email": "rick@ejemplo.com",
+    "telefono": "11-5555-7890",
+    "imagen": "/imagenes/Rick.webp"
+  }
+]
